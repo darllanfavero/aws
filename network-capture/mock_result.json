@@ -1,0 +1,13 @@
+{
+  "logs": [
+    {
+      "event": "response",
+      "timestamp": 6075,
+      "url": "https://getcdn.nowonline.com.br/Content/Channel/SPOGLHD/dsc2/manifest.mpd",
+      "status": 200,
+      "resourceType": "fetch",
+      "fromServiceWorker": false,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\n<MPD profiles=\"urn:mpeg:dash:profile:isoff-live:2011\" type=\"dynamic\" availabilityStartTime=\"1970-01-01T00:00:00Z\" minBufferTime=\"PT2.00S\">\n    <Period start=\"PT0S\" id=\"1\">\n        <AdaptationSet mimeType=\"video/mp4\" startWithSAP=\"1\" segmentAlignment=\"true\" par=\"16:9\">\n            <ContentProtection schemeIdUri=\"urn:mpeg:dash:mp4protection:2011\" value=\"cenc\" />\n            <ContentProtection schemeIdUri=\"urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95\" />\n            <ContentProtection schemeIdUri=\"urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed\" />\n            <SegmentTemplate timescale=\"10000000\" presentationTimeOffset=\"0\" media=\"$RepresentationID$/$Time$.m4s\" initialization=\"$RepresentationID$/init.mp4\">\n                <SegmentTimeline>\n                    <S t=\"4675684381011292\" d=\"20020000\" r=\"59\" />\n                </SegmentTimeline>\n            </SegmentTemplate>\n            <Representation width=\"398\" height=\"224\" frameRate=\"30000/1001\" codec"
+    }
+  ]
+}
