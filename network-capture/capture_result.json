@@ -1,0 +1,1059 @@
+{
+  "cookies": [
+    {
+      "name": "bitmovin_analytics_uuid",
+      "value": "2723e07d-758b-43ce-8cad-90e294217529",
+      "domain": "development.3ss.tv",
+      "path": "/",
+      "expires": 1798042615.982794,
+      "size": 59,
+      "httpOnly": false,
+      "secure": false,
+      "session": false,
+      "priority": "Medium",
+      "sameParty": false,
+      "sourceScheme": "Secure"
+    },
+    {
+      "name": "up",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyLCJ1c2VybmFtZSI6Im5vY2JyYXNpbCIsInVzZXJQQ0xldmVsRXBnIjoiOTkiLCJ1c2VyUGNFeHRlbmRlZFJhdGluZ3MiOiIiLCJzdHJlYW1pbmdTZXNzaW9uSWQiOiJiODkxY2YxMy1iOTA1LTQyZDYtODQwNy0wMzY5MGE4YTc4NTkiLCJpYXQiOjE3NjY1MDY2MTV9.VtAH44US-Za5zASE4-ahNaHJn3BIqo4B6R1oV2egUis",
+      "domain": ".3ss.tv",
+      "path": "/",
+      "expires": 1782058615.975433,
+      "size": 299,
+      "httpOnly": false,
+      "secure": true,
+      "session": false,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sameParty": false,
+      "sourceScheme": "Secure"
+    },
+    {
+      "name": "cookiesession1",
+      "value": "678A3E2B0484B3B8CAC34C43896F0753",
+      "domain": ".3ss.tv",
+      "path": "/",
+      "expires": 1798042614.762978,
+      "size": 46,
+      "httpOnly": true,
+      "secure": true,
+      "session": false,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sameParty": false,
+      "sourceScheme": "Secure"
+    },
+    {
+      "name": "6df00a0c49b6e342f9ed3346cca75ca4",
+      "value": "7afb4f50705f5df0c693a91edd4f9446",
+      "domain": ".3ss.tv",
+      "path": "/",
+      "expires": -1,
+      "size": 64,
+      "httpOnly": true,
+      "secure": true,
+      "session": true,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sameParty": false,
+      "sourceScheme": "Secure"
+    },
+    {
+      "name": "dtCookie",
+      "value": "v_4_srv_5_sn_70D40EDCBC7AA6B34FD93CFC923B08D2_perc_100000_ol_0_mul_1_app-3Ab630a8e1ad80f46c_1",
+      "domain": ".3ss.tv",
+      "path": "/",
+      "expires": -1,
+      "size": 101,
+      "httpOnly": false,
+      "secure": true,
+      "session": true,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sameParty": false,
+      "sourceScheme": "Secure"
+    },
+    {
+      "name": "sessionId",
+      "value": "64a546e3-a627-55c2-b5eb-959a0686be2e",
+      "domain": ".3ss.tv",
+      "path": "/",
+      "expires": -1,
+      "size": 45,
+      "httpOnly": false,
+      "secure": true,
+      "session": true,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sameParty": false,
+      "sourceScheme": "Secure"
+    },
+    {
+      "name": "avs_authmethod",
+      "value": "PASSWORD",
+      "domain": ".3ss.tv",
+      "path": "/",
+      "expires": 1782058614.204032,
+      "size": 22,
+      "httpOnly": false,
+      "secure": true,
+      "session": false,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sameParty": false,
+      "sourceScheme": "Secure"
+    },
+    {
+      "name": "avs_user_info",
+      "value": "NET%20SAO%20PAULO%20LTDA%7C%7Cgustavo.carminatti%40gmail.com",
+      "domain": ".3ss.tv",
+      "path": "/",
+      "expires": 1782058614.204021,
+      "size": 73,
+      "httpOnly": false,
+      "secure": true,
+      "session": false,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sameParty": false,
+      "sourceScheme": "Secure"
+    },
+    {
+      "name": "LoginInfo",
+      "value": "%22%7B%22resultCode%22%3A%22OK%22%2C%22errorDescription%22%3A%22%22%2C%22message%22%3A%22%22%2C%22systemTime%22%3A1766506614%2C%22crmAccountId%22%3A%22nocbrasil%22%2C%22userName%22%3A%22NET%20SAO%20PAULO%20LTDA%22%2C%22idmSessionId%22%3A%22%22%2C%22defaultServiceID%22%3A%22313560111003%22%2C%22serviceIDList%22%3Anull%2C%22isTvVas%22%3Afalse%7D%22",
+      "domain": ".3ss.tv",
+      "path": "/",
+      "expires": 1782058614.204008,
+      "size": 357,
+      "httpOnly": false,
+      "secure": true,
+      "session": false,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sameParty": false,
+      "sourceScheme": "Secure"
+    },
+    {
+      "name": "avs_cookie",
+      "value": "eyJhbGciOiJIUzI1NiJ9.eyJwYXlsb2FkIjoicHcyYkZiVWozSlA1TTFWRDdlRzZ3WDVmY05xcmVUQ0ZSOE8zd0xaRjRLSFAyNnJpNDBKZW40MC9yY0gzWm5ka2ZyNyt5VG1IMktYbjkxaWVxSHRTUkN3cHdTTFBCK2FVNGs4aVhYY2NsY3p4WFFFVzhJcjRUUTNpVVVmQ212Sjc4NUw5MmEreTBrK0hiUlVNNnhXSElOdVdSSTdzUVFTQXlxYUR0eTNaT2Y3NzRaZDlIeW5XWUg2NFdaNjRqR21oRGgvZUxjOVloalg2NGZieVBPWHhzeW5kamxpVjJxWGtQWm9MSExjTEJyQmF1QkdxeEwybEhEcGZvM05Wb2NyV1dJU0dwbnJrdFl5RjdEUWZ4VFJLMUp0SStpMzNUZDdYUVlMS1hRVT0iLCJpc3MiOiJBVlMiLCJleHAiOjE3ODIwNTg2MTMsIm5vbmNlIjoiW0JANWRmMjM1MWIifQ.XzMa7wnRs7M8mS32hmbOAI3z7UwbmzengiwTAvoDIVU",
+      "domain": ".3ss.tv",
+      "path": "/",
+      "expires": 1782058614.203986,
+      "size": 557,
+      "httpOnly": false,
+      "secure": true,
+      "session": false,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sameParty": false,
+      "sourceScheme": "Secure"
+    },
+    {
+      "name": "PF",
+      "value": "ISfv4bDrmLyM5mx0jaUtEf6gEGUfqmX9mzaQwxHWnWz1",
+      "domain": ".3ss.tv",
+      "path": "/",
+      "expires": -1,
+      "size": 46,
+      "httpOnly": true,
+      "secure": true,
+      "session": true,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sameParty": false,
+      "sourceScheme": "Secure"
+    }
+  ],
+  "pageContentLength": 23041,
+  "logs": [
+    {
+      "event": "request",
+      "timestamp": 3,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/",
+      "method": "GET",
+      "headers": {
+        "accept-language": "en-US,en;q=0.9",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "resourceType": "document"
+    },
+    {
+      "event": "request",
+      "timestamp": 377,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/css/common_app.6bbe9984.chunk.css",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "resourceType": "stylesheet"
+    },
+    {
+      "event": "request",
+      "timestamp": 377,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/spinner.png",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "resourceType": "image"
+    },
+    {
+      "event": "request",
+      "timestamp": 377,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/vendor_react.d487d4e0.chunk.js",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "resourceType": "script"
+    },
+    {
+      "event": "request",
+      "timestamp": 378,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/common_app.1cbf92e3.chunk.js",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "resourceType": "script"
+    },
+    {
+      "event": "request",
+      "timestamp": 378,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/main.6a287f32.chunk.js",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "resourceType": "script"
+    },
+    {
+      "event": "response",
+      "timestamp": 380,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/",
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "1840",
+        "content-type": "text/html",
+        "date": "Tue, 23 Dec 2025 16:16:52 GMT",
+        "etag": "\"1090-6250fed165fce-gzip\"",
+        "keep-alive": "timeout=5, max=100",
+        "last-modified": "Tue, 22 Oct 2024 12:29:52 GMT",
+        "server": "Apache/2.4.18 (Ubuntu)",
+        "vary": "Accept-Encoding"
+      },
+      "resourceType": "document",
+      "body": "<!doctype html><html lang=\"en\"><head><style>@keyframes rotate{to{transform:rotate(1turn)}}#root:empty+.loader{display:flex}.loader{display:none;position:absolute;top:0;left:0;width:100vw;height:100vh;background-color:#000;justify-content:center;align-items:center}.loader img{width:5vw;height:5vw;animation:rotate 2s linear infinite}</style><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/favicon.ico\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#000000\"/><meta name=\"description\" content=\"Web site created using create-react-app\"/><link rel=\"apple-touch-icon\" href=\"https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/logo192.png\"/><link rel=\"manifest\" href=\"https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/manifest.json\"/><script type=\"text/javascript\">window.__start_time__=Date.now()/1e3</script><title>Claro tv+</title><link href=\"https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/css/common_app.6bbe9984.chunk.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div><div class=\"loader\"><img src=\"https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/spinner.png\" alt=\"Spinner\"/></div><script>!function(e){function t(t){for(var n,a,i=t[0],c=t[1],l=t[2],f=0,p=[];f<i.length;f++)a=i[f],Object.prototype.hasOwnProperty.call(o,a)&&o[a]&&p.push(o[a][0]),o[a]=0;for(n in c)Object.prototype.hasOwnProperty.call(c,n)&&(e[n]=c[n]);for(s&&s(t);p.length;)p.shift()();return u.push.apply(u,l||[]),r()}function r(){for(var e,t=0;t<u.length;t++){for(var r=u[t],n=!0,i=1;i<r.length;i++){var c=r[i];0!==o[c]&&(n=!1)}n&&(u.splice(t--,1),e=a(a.s=r[0]))}return e}var n={},o={2:0},u=[];function a(t){if(n[t])return n[t].exports;var r=n[t]={i:t,l:!1,exports:{}};return e[t].call(r.exports,r,r.exports,a),r.l=!0,r.exports}a.e=function(e){var t=[],r=o[e];if(0!==r)if(r)t.push(r[2]);else{var n=new Promise((function(t,n){r=o[e]=[t,n]}));t.push(r[2]=n);var u,i=document.createElement(\"script\");i.charset=\"utf-8\",i.timeout=120,a.nc&&i.setAttribute(\"nonce\",a.nc),i.src=function(e){return a.p+\"static/js/\"+({}[e]||e)+\".\"+{4:\"6565e1e1\"}[e]+\".chunk.js\"}(e);var c=new Error;u=function(t){i.onerror=i.onload=null,clearTimeout(l);var r=o[e];if(0!==r){if(r){var n=t&&(\"load\"===t.type?\"missing\":t.type),u=t&&t.target&&t.target.src;c.message=\"Loading chunk \"+e+\" failed.\\n(\"+n+\": \"+u+\")\",c.name=\"ChunkLoadError\",c.type=n,c.request=u,r[1](c)}o[e]=void 0}};var l=setTimeout((function(){u({type:\"timeout\",target:i})}),12e4);i.onerror=i.onload=u,document.head.appendChild(i)}return Promise.all(t)},a.m=e,a.c=n,a.d=function(e,t,r){a.o(e,t)||Object.defineProperty(e,t,{enumerable:!0,get:r})},a.r=function(e){\"undefined\"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:\"Module\"}),Object.defineProperty(e,\"__esModule\",{value:!0})},a.t=function(e,t){if(1&t&&(e=a(e)),8&t)return e;if(4&t&&\"object\"==typeof e&&e&&e.__esModule)return e;var r=Object.create(null);if(a.r(r),Object.defineProperty(r,\"default\",{enumerable:!0,value:e}),2&t&&\"string\"!=typeof e)for(var n in e)a.d(r,n,function(t){return e[t]}.bind(null,n));return r},a.n=function(e){var t=e&&e.__esModule?function(){return e.default}:function(){return e};return a.d(t,\"a\",t),t},a.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},a.p=\"https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/\",a.oe=function(e){throw console.error(e),e};var i=this[\"webpackJsonp3ss-new\"]=this[\"webpackJsonp3ss-new\"]||[],c=i.push.bind(i);i.push=t,i=i.slice();for(var l=0;l<i.length;l++)t(i[l]);var s=c;r()}([])</script><script src=\"https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/vendor_react.d487d4e0.chunk.js\"></script><script src=\"https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/common_app.1cbf92e3.chunk.js\"></script><script src=\"https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/main.6a287f32.chunk.js\"></script></body></html>"
+    },
+    {
+      "event": "response",
+      "timestamp": 493,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/css/common_app.6bbe9984.chunk.css",
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "16374",
+        "content-type": "text/css",
+        "date": "Tue, 23 Dec 2025 16:16:52 GMT",
+        "etag": "\"1fc5e-6250fed16197e-gzip\"",
+        "keep-alive": "timeout=5, max=99",
+        "last-modified": "Tue, 22 Oct 2024 12:29:52 GMT",
+        "server": "Apache/2.4.18 (Ubuntu)",
+        "vary": "Accept-Encoding"
+      },
+      "resourceType": "stylesheet",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "response",
+      "timestamp": 712,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/spinner.png",
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Keep-Alive",
+        "content-length": "2544",
+        "content-type": "image/png",
+        "date": "Tue, 23 Dec 2025 16:16:52 GMT",
+        "etag": "\"9f0-6250fe9e8cefc\"",
+        "keep-alive": "timeout=5, max=100",
+        "last-modified": "Tue, 22 Oct 2024 12:28:59 GMT",
+        "server": "Apache/2.4.18 (Ubuntu)"
+      },
+      "resourceType": "image",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "response",
+      "timestamp": 738,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/main.6a287f32.chunk.js",
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "7962",
+        "content-type": "application/javascript",
+        "date": "Tue, 23 Dec 2025 16:16:52 GMT",
+        "etag": "\"6dcb-6250fed16197e-gzip\"",
+        "keep-alive": "timeout=5, max=100",
+        "last-modified": "Tue, 22 Oct 2024 12:29:52 GMT",
+        "server": "Apache/2.4.18 (Ubuntu)",
+        "vary": "Accept-Encoding"
+      },
+      "resourceType": "script",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "response",
+      "timestamp": 952,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/vendor_react.d487d4e0.chunk.js",
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "45958",
+        "content-type": "application/javascript",
+        "date": "Tue, 23 Dec 2025 16:16:52 GMT",
+        "etag": "\"22eb9-6250fed165fce-gzip\"",
+        "keep-alive": "timeout=5, max=100",
+        "last-modified": "Tue, 22 Oct 2024 12:29:52 GMT",
+        "server": "Apache/2.4.18 (Ubuntu)",
+        "vary": "Accept-Encoding"
+      },
+      "resourceType": "script",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "response",
+      "timestamp": 1211,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/common_app.1cbf92e3.chunk.js",
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Keep-Alive",
+        "content-encoding": "gzip",
+        "content-type": "application/javascript",
+        "date": "Tue, 23 Dec 2025 16:16:52 GMT",
+        "etag": "\"3063dc-6250fed165fce-gzip\"",
+        "keep-alive": "timeout=5, max=98",
+        "last-modified": "Tue, 22 Oct 2024 12:29:52 GMT",
+        "server": "Apache/2.4.18 (Ubuntu)",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      },
+      "resourceType": "script",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 1339,
+      "url": "https://api-pet.claro.3ss.tv/api/auth/login",
+      "method": "OPTIONS",
+      "headers": {
+        "accept": "*/*",
+        "access-control-request-headers": "content-type,x-api-key,x-client-app-version,x-device-id,x-device-model,x-device-type,x-operating-system,x-operating-system-version,x-request-timeout",
+        "access-control-request-method": "POST",
+        "origin": "https://development.3ss.tv",
+        "sec-fetch-mode": "cors",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36"
+      },
+      "resourceType": "other"
+    },
+    {
+      "event": "request",
+      "timestamp": 1339,
+      "url": "https://api-pet.claro.3ss.tv/api/auth/login",
+      "method": "POST",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "x-device-id": "9de6d87a-5207-4228-8746-9de3f794a082",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "x-operating-system-version": "10.0.0.0",
+        "x-api-key": "c59462d7-9518-4fbf-85fb-0646fc924128",
+        "sec-ch-ua-mobile": "?0",
+        "x-device-type": "smart_tv",
+        "x-device-model": "2021",
+        "accept": "application/json, text/plain, */*",
+        "content-type": "application/json",
+        "referer": "https://development.3ss.tv/",
+        "accept-language": "en-US,en;q=0.9",
+        "x-operating-system": "tizen",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "x-request-timeout": "60000",
+        "x-client-app-version": "1.25.0.0"
+      },
+      "postData": "{\"username\":\"nocbrasil\",\"password\":\"n0cbr4s1l\"}",
+      "resourceType": "xhr"
+    },
+    {
+      "event": "request",
+      "timestamp": 1340,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/manifest.json",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "resourceType": "manifest"
+    },
+    {
+      "event": "request",
+      "timestamp": 1341,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/favicon.ico",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "resourceType": "other"
+    },
+    {
+      "event": "response",
+      "timestamp": 1390,
+      "url": "https://api-pet.claro.3ss.tv/api/auth/login",
+      "status": 204,
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "access-control-allow-headers": "content-type,x-api-key,x-client-app-version,x-device-id,x-device-model,x-device-type,x-operating-system,x-operating-system-version,x-request-timeout",
+        "access-control-allow-methods": "GET,HEAD,PUT,PATCH,POST,DELETE",
+        "access-control-allow-origin": "https://development.3ss.tv",
+        "access-control-expose-headers": "Set-Cookie",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Tue, 23 Dec 2025 16:16:53 GMT",
+        "vary": "Origin, Access-Control-Request-Headers",
+        "x-powered-by": "Express"
+      },
+      "resourceType": "other",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "response",
+      "timestamp": 1453,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/favicon.ico",
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Keep-Alive",
+        "content-length": "3870",
+        "content-type": "image/vnd.microsoft.icon",
+        "date": "Tue, 23 Dec 2025 16:16:53 GMT",
+        "etag": "\"f1e-6250fe9e8cb14\"",
+        "keep-alive": "timeout=5, max=97",
+        "last-modified": "Tue, 22 Oct 2024 12:28:59 GMT",
+        "server": "Apache/2.4.18 (Ubuntu)"
+      },
+      "resourceType": "other",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "response",
+      "timestamp": 1703,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/manifest.json",
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Keep-Alive",
+        "content-length": "492",
+        "content-type": "application/json",
+        "date": "Tue, 23 Dec 2025 16:16:53 GMT",
+        "etag": "\"1ec-6250fe9e8cefc\"",
+        "keep-alive": "timeout=5, max=100",
+        "last-modified": "Tue, 22 Oct 2024 12:28:59 GMT",
+        "server": "Apache/2.4.18 (Ubuntu)"
+      },
+      "resourceType": "manifest",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 1704,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/logo192.png",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "resourceType": "other"
+    },
+    {
+      "event": "response",
+      "timestamp": 1817,
+      "url": "https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/logo192.png",
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Keep-Alive",
+        "content-length": "5347",
+        "content-type": "image/png",
+        "date": "Tue, 23 Dec 2025 16:16:53 GMT",
+        "etag": "\"14e3-6250fe9e8cb14\"",
+        "keep-alive": "timeout=5, max=96",
+        "last-modified": "Tue, 22 Oct 2024 12:28:59 GMT",
+        "server": "Apache/2.4.18 (Ubuntu)"
+      },
+      "resourceType": "other",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 2418,
+      "url": "https://api-pet.claro.3ss.tv/api/entitlement/playback",
+      "method": "OPTIONS",
+      "headers": {
+        "accept": "*/*",
+        "access-control-request-headers": "content-type,x-api-key,x-client-app-version,x-device-id,x-device-model,x-device-type,x-operating-system,x-operating-system-version,x-request-timeout",
+        "access-control-request-method": "DELETE",
+        "origin": "https://development.3ss.tv",
+        "sec-fetch-mode": "cors",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36"
+      },
+      "resourceType": "other"
+    },
+    {
+      "event": "request",
+      "timestamp": 2418,
+      "url": "https://api-pet.claro.3ss.tv/api/entitlement/playback",
+      "method": "DELETE",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "x-device-id": "9de6d87a-5207-4228-8746-9de3f794a082",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "x-operating-system-version": "10.0.0.0",
+        "x-api-key": "c59462d7-9518-4fbf-85fb-0646fc924128",
+        "sec-ch-ua-mobile": "?0",
+        "x-device-type": "smart_tv",
+        "x-device-model": "2021",
+        "accept": "application/json, text/plain, */*",
+        "content-type": "application/json; charset=UTF-8",
+        "referer": "https://development.3ss.tv/",
+        "accept-language": "en-US,en;q=0.9",
+        "x-operating-system": "tizen",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "x-request-timeout": "60000",
+        "x-client-app-version": "1.25.0.0"
+      },
+      "postData": "{\"type\":\"TV\",\"id\":\"124\",\"bookmark\":0,\"play_time\":0}",
+      "resourceType": "xhr"
+    },
+    {
+      "event": "response",
+      "timestamp": 2420,
+      "url": "https://api-pet.claro.3ss.tv/api/auth/login",
+      "status": 200,
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "access-control-allow-origin": "https://development.3ss.tv",
+        "access-control-expose-headers": "Set-Cookie",
+        "cache-control": "no-store",
+        "connection": "keep-alive",
+        "content-length": "341",
+        "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+        "content-type": "application/json; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Tue, 23 Dec 2025 16:16:54 GMT",
+        "etag": "W/\"155-oEt7T0KwQZPWfB8Tl+2tDZWVsOI\"",
+        "origin-agent-cluster": "?1",
+        "referrer-policy": "no-referrer",
+        "set-cookie": "PF=ISfv4bDrmLyM5mx0jaUtEf6gEGUfqmX9mzaQwxHWnWz1; Domain=3ss.tv; Path=/; HttpOnly; Secure; SameSite=None\navs_cookie=eyJhbGciOiJIUzI1NiJ9.eyJwYXlsb2FkIjoicHcyYkZiVWozSlA1TTFWRDdlRzZ3WDVmY05xcmVUQ0ZSOE8zd0xaRjRLSFAyNnJpNDBKZW40MC9yY0gzWm5ka2ZyNyt5VG1IMktYbjkxaWVxSHRTUkN3cHdTTFBCK2FVNGs4aVhYY2NsY3p4WFFFVzhJcjRUUTNpVVVmQ212Sjc4NUw5MmEreTBrK0hiUlVNNnhXSElOdVdSSTdzUVFTQXlxYUR0eTNaT2Y3NzRaZDlIeW5XWUg2NFdaNjRqR21oRGgvZUxjOVloalg2NGZieVBPWHhzeW5kamxpVjJxWGtQWm9MSExjTEJyQmF1QkdxeEwybEhEcGZvM05Wb2NyV1dJU0dwbnJrdFl5RjdEUWZ4VFJLMUp0SStpMzNUZDdYUVlMS1hRVT0iLCJpc3MiOiJBVlMiLCJleHAiOjE3ODIwNTg2MTMsIm5vbmNlIjoiW0JANWRmMjM1MWIifQ.XzMa7wnRs7M8mS32hmbOAI3z7UwbmzengiwTAvoDIVU; Max-Age=15552000; Domain=3ss.tv; Path=/; Expires=Sun, 21 Jun 2026 16:16:54 GMT; Secure; SameSite=None\nLoginInfo=%22%7B%22resultCode%22%3A%22OK%22%2C%22errorDescription%22%3A%22%22%2C%22message%22%3A%22%22%2C%22systemTime%22%3A1766506614%2C%22crmAccountId%22%3A%22nocbrasil%22%2C%22userName%22%3A%22NET%20SAO%20PAULO%20LTDA%22%2C%22idmSessionId%22%3A%22%22%2C%22defaultServiceID%22%3A%22313560111003%22%2C%22serviceIDList%22%3Anull%2C%22isTvVas%22%3Afalse%7D%22; Max-Age=15552000; Domain=3ss.tv; Path=/; Expires=Sun, 21 Jun 2026 16:16:54 GMT; Secure; SameSite=None\navs_user_info=NET%20SAO%20PAULO%20LTDA%7C%7Cgustavo.carminatti%40gmail.com; Max-Age=15552000; Domain=3ss.tv; Path=/; Expires=Sun, 21 Jun 2026 16:16:54 GMT; Secure; SameSite=None\navs_authmethod=PASSWORD; Max-Age=15552000; Domain=3ss.tv; Path=/; Expires=Sun, 21 Jun 2026 16:16:54 GMT; Secure; SameSite=None\nsessionId=64a546e3-a627-55c2-b5eb-959a0686be2e; Domain=3ss.tv; Path=/; Secure; SameSite=None\ndtCookie=v_4_srv_5_sn_70D40EDCBC7AA6B34FD93CFC923B08D2_perc_100000_ol_0_mul_1_app-3Ab630a8e1ad80f46c_1; Domain=3ss.tv; Path=/; Secure; SameSite=None\n6df00a0c49b6e342f9ed3346cca75ca4=7afb4f50705f5df0c693a91edd4f9446; Domain=3ss.tv; Path=/; HttpOnly; Secure; SameSite=None",
+        "strict-transport-security": "max-age=15552000; includeSubDomains",
+        "vary": "Origin",
+        "x-content-type-options": "nosniff",
+        "x-dns-prefetch-control": "off",
+        "x-download-options": "noopen",
+        "x-frame-options": "SAMEORIGIN",
+        "x-permitted-cross-domain-policies": "none",
+        "x-xss-protection": "0"
+      },
+      "resourceType": "xhr",
+      "body": "{\"success\":true,\"data\":{\"contract_type\":\"NET\",\"set_pin\":false,\"user_id\":\"nocbrasil\",\"is_alc\":true,\"claro_id\":\"bsg9EXFGWKI7A2ZxZ03XjD4ZiVYsatPwKGPJBr3dwSw=\",\"user_cpf\":\"65697161002094\",\"default_contract_id\":\"313560111003\",\"auth_type\":\"credential\"},\"err\":null,\"transaction_id\":\"bfad89f7-46fe-481b-8ba8-d715b791d8b9\",\"servertime\":1766506614201}"
+    },
+    {
+      "event": "response",
+      "timestamp": 2422,
+      "url": "https://api-pet.claro.3ss.tv/api/entitlement/playback",
+      "status": 204,
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "access-control-allow-headers": "content-type,x-api-key,x-client-app-version,x-device-id,x-device-model,x-device-type,x-operating-system,x-operating-system-version,x-request-timeout",
+        "access-control-allow-methods": "GET,HEAD,PUT,PATCH,POST,DELETE",
+        "access-control-allow-origin": "https://development.3ss.tv",
+        "access-control-expose-headers": "Set-Cookie",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Tue, 23 Dec 2025 16:16:54 GMT",
+        "vary": "Origin, Access-Control-Request-Headers",
+        "x-powered-by": "Express"
+      },
+      "resourceType": "other",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 2976,
+      "url": "https://api-pet.claro.3ss.tv/api/entitlement/playback",
+      "method": "POST",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "x-device-id": "9de6d87a-5207-4228-8746-9de3f794a082",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "x-operating-system-version": "10.0.0.0",
+        "x-api-key": "c59462d7-9518-4fbf-85fb-0646fc924128",
+        "sec-ch-ua-mobile": "?0",
+        "x-device-type": "smart_tv",
+        "x-device-model": "2021",
+        "accept": "application/json, text/plain, */*",
+        "content-type": "application/json; charset=UTF-8",
+        "referer": "https://development.3ss.tv/",
+        "accept-language": "en-US,en;q=0.9",
+        "x-operating-system": "tizen",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "x-request-timeout": "60000",
+        "x-client-app-version": "1.25.0.0"
+      },
+      "postData": "{\"channel_id\":\"124\",\"type\":\"TV\",\"city\":\"Sao Paulo\",\"state\":\"Sao Paulo\",\"drmType\":\"widevine\"}",
+      "resourceType": "xhr"
+    },
+    {
+      "event": "response",
+      "timestamp": 2977,
+      "url": "https://api-pet.claro.3ss.tv/api/entitlement/playback",
+      "status": 200,
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "access-control-allow-origin": "https://development.3ss.tv",
+        "access-control-expose-headers": "Set-Cookie",
+        "cache-control": "no-store",
+        "connection": "keep-alive",
+        "content-length": "120",
+        "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+        "content-type": "application/json; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Tue, 23 Dec 2025 16:16:54 GMT",
+        "etag": "W/\"78-JW8chRWStT4h6m7pE0Jtyx2Z3lU\"",
+        "origin-agent-cluster": "?1",
+        "referrer-policy": "no-referrer",
+        "set-cookie": "sessionId=64a546e3-a627-55c2-b5eb-959a0686be2e; Domain=3ss.tv; Path=/; Secure; SameSite=None\ncookiesession1=678A3E2B0484B3B8CAC34C43896F0753; Domain=3ss.tv; Path=/; Expires=Wed, 23 Dec 2026 16:16:54 GMT; HttpOnly; Secure; SameSite=None",
+        "strict-transport-security": "max-age=15552000; includeSubDomains",
+        "vary": "Origin",
+        "x-content-type-options": "nosniff",
+        "x-dns-prefetch-control": "off",
+        "x-download-options": "noopen",
+        "x-frame-options": "SAMEORIGIN",
+        "x-permitted-cross-domain-policies": "none",
+        "x-xss-protection": "0"
+      },
+      "resourceType": "xhr",
+      "body": "{\"success\":true,\"data\":{},\"err\":null,\"transaction_id\":\"c8552fd6-92d7-4da7-a1ad-4d91f9ba9707\",\"servertime\":1766506614760}"
+    },
+    {
+      "event": "request",
+      "timestamp": 4235,
+      "url": "https://analytics-ingress-global.bitmovin.com/licensing",
+      "method": "POST",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "content-type": "text/plain",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        ":authority": "analytics-ingress-global.bitmovin.com",
+        ":method": "POST",
+        ":path": "/licensing",
+        ":scheme": "https",
+        "accept": "*/*",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "content-length": "96",
+        "origin": "https://development.3ss.tv",
+        "priority": "u=1, i",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site"
+      },
+      "postData": "{\"analyticsVersion\":\"v2.32.5\",\"domain\":\"localhost\",\"key\":\"03B9B05A-B60E-4E9C-AC02-1E171B603575\"}",
+      "resourceType": "xhr"
+    },
+    {
+      "event": "request",
+      "timestamp": 4235,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 140'%3E%3Cpath d='M70 5C34.1 5 5 34.1 5 70s29.1 65 65 65 65-29.1 65-65S105.9 5 70 5zm0 127c-34.2 0-62-27.8-62-62S35.8 8 70 8s62 27.8 62 62-27.8 62-62 62z' opacity='.6' fill-rule='evenodd' clip-rule='evenodd' fill='%23fff'/%3E%3Cpath d='M89.2 68.5L63.1 50.4c-.6-.4-1.4-.5-2-.1-.6.3-1.1 1-1.1 1.7v36.2c0 .7.4 1.4 1.1 1.7.3.1.6.2.9.2.4 0 .8-.1 1.1-.4l26.1-18.1c.5-.4.8-.9.8-1.5 0-.7-.3-1.3-.8-1.6zM63.9 84.4V55.6L84.7 70 63.9 84.4z' fill-rule='evenodd' clip-rule='evenodd' fill='%23fff'/%3E%3C/svg%3E",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "referer": ""
+      },
+      "resourceType": "image"
+    },
+    {
+      "event": "response",
+      "timestamp": 4235,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 140'%3E%3Cpath d='M70 5C34.1 5 5 34.1 5 70s29.1 65 65 65 65-29.1 65-65S105.9 5 70 5zm0 127c-34.2 0-62-27.8-62-62S35.8 8 70 8s62 27.8 62 62-27.8 62-62 62z' opacity='.6' fill-rule='evenodd' clip-rule='evenodd' fill='%23fff'/%3E%3Cpath d='M89.2 68.5L63.1 50.4c-.6-.4-1.4-.5-2-.1-.6.3-1.1 1-1.1 1.7v36.2c0 .7.4 1.4 1.1 1.7.3.1.6.2.9.2.4 0 .8-.1 1.1-.4l26.1-18.1c.5-.4.8-.9.8-1.5 0-.7-.3-1.3-.8-1.6zM63.9 84.4V55.6L84.7 70 63.9 84.4z' fill-rule='evenodd' clip-rule='evenodd' fill='%23fff'/%3E%3C/svg%3E",
+      "status": 200,
+      "headers": {
+        "content-type": "image/svg+xml;charset=utf-8"
+      },
+      "resourceType": "image",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 4235,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3E.st0{fill:%23fff}%3C/style%3E%3Cpath class='st0' d='M27.7 5.4H6.4c-1.2 0-2.1 1-2.1 2.1v2.1h2.1V7.5h21.3v12.8h-8.5v2.1h8.5c1.2 0 2.1-1 2.1-2.1V7.5c0-1.2-.9-2.1-2.1-2.1z' id='Rectangle_9_copy'/%3E%3Cpath class='st0' d='M2.2 12.8v2.1c6.5 0 11.7 5.2 11.7 11.7H16C16 19 9.8 12.8 2.2 12.8zm0 5.3v2.1c3.5 0 6.4 2.9 6.4 6.4h2.1c0-4.6-3.8-8.5-8.5-8.5zm0 5.3v3.2h3.2c0-1.8-1.4-3.2-3.2-3.2z' id='Rectangle_12'/%3E%3C/svg%3E",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "referer": ""
+      },
+      "resourceType": "image"
+    },
+    {
+      "event": "response",
+      "timestamp": 4236,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3E.st0{fill:%23fff}%3C/style%3E%3Cpath class='st0' d='M27.7 5.4H6.4c-1.2 0-2.1 1-2.1 2.1v2.1h2.1V7.5h21.3v12.8h-8.5v2.1h8.5c1.2 0 2.1-1 2.1-2.1V7.5c0-1.2-.9-2.1-2.1-2.1z' id='Rectangle_9_copy'/%3E%3Cpath class='st0' d='M2.2 12.8v2.1c6.5 0 11.7 5.2 11.7 11.7H16C16 19 9.8 12.8 2.2 12.8zm0 5.3v2.1c3.5 0 6.4 2.9 6.4 6.4h2.1c0-4.6-3.8-8.5-8.5-8.5zm0 5.3v3.2h3.2c0-1.8-1.4-3.2-3.2-3.2z' id='Rectangle_12'/%3E%3C/svg%3E",
+      "status": 200,
+      "headers": {
+        "content-type": "image/svg+xml;charset=utf-8"
+      },
+      "resourceType": "image",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 4236,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M23.3 15.2L9.8 5.6c-.3-.2-.7-.3-1-.1-.3.2-.5.5-.5.8v19.3c0 .4.2.7.6.9.1.1.3.1.4.1.2 0 .4-.1.6-.2l13.4-9.7c.3-.2.4-.5.4-.8-.1-.2-.2-.6-.4-.7zm-13 8.4V8.4L21 16l-10.7 7.6z' fill='%23fff'/%3E%3C/svg%3E",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "referer": ""
+      },
+      "resourceType": "image"
+    },
+    {
+      "event": "response",
+      "timestamp": 4236,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M23.3 15.2L9.8 5.6c-.3-.2-.7-.3-1-.1-.3.2-.5.5-.5.8v19.3c0 .4.2.7.6.9.1.1.3.1.4.1.2 0 .4-.1.6-.2l13.4-9.7c.3-.2.4-.5.4-.8-.1-.2-.2-.6-.4-.7zm-13 8.4V8.4L21 16l-10.7 7.6z' fill='%23fff'/%3E%3C/svg%3E",
+      "status": 200,
+      "headers": {
+        "content-type": "image/svg+xml;charset=utf-8"
+      },
+      "resourceType": "image",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 4236,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3E.st0{fill:%23fff}%3C/style%3E%3Cpath class='st0' d='M19.3 5.5c-.3-.2-.8-.1-1.1.1l-9.9 7.1v2.5l9.6-6.9v15.4l-9.6-7v2.5l10 7.1c.2.1.4.2.6.2s.3 0 .5-.1c.3-.2.6-.5.6-.9V6.3c-.1-.3-.3-.6-.7-.8z' id='Rectangle_4'/%3E%3Cpath class='st0' d='M12.2 13.1H6.4c-1.1 0-1.9.9-1.9 1.9v2c0 1.1.9 1.9 1.9 1.9h5.8c1.1 0 1.9-.9 1.9-1.9v-2c0-1-.9-1.9-1.9-1.9zm0 3.9H6.4v-2h5.8v2z' id='Rectangle_2_copy_4'/%3E%3Cpath class='st0' d='M27.6 10.2c-.6 0-1 .4-1 1v9.7c0 .6.4 1 1 1s1-.4 1-1v-9.7c0-.6-.4-1-1-1z' id='Rounded_Rectangle_3'/%3E%3Cpath class='st0' d='M23.7 12.1c-.6 0-1 .4-1 1v5.8c0 .6.4 1 1 1s1-.4 1-1v-5.8c0-.6-.4-1-1-1z' id='Rounded_Rectangle_4'/%3E%3C/svg%3E",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "referer": ""
+      },
+      "resourceType": "image"
+    },
+    {
+      "event": "response",
+      "timestamp": 4237,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3E.st0{fill:%23fff}%3C/style%3E%3Cpath class='st0' d='M19.3 5.5c-.3-.2-.8-.1-1.1.1l-9.9 7.1v2.5l9.6-6.9v15.4l-9.6-7v2.5l10 7.1c.2.1.4.2.6.2s.3 0 .5-.1c.3-.2.6-.5.6-.9V6.3c-.1-.3-.3-.6-.7-.8z' id='Rectangle_4'/%3E%3Cpath class='st0' d='M12.2 13.1H6.4c-1.1 0-1.9.9-1.9 1.9v2c0 1.1.9 1.9 1.9 1.9h5.8c1.1 0 1.9-.9 1.9-1.9v-2c0-1-.9-1.9-1.9-1.9zm0 3.9H6.4v-2h5.8v2z' id='Rectangle_2_copy_4'/%3E%3Cpath class='st0' d='M27.6 10.2c-.6 0-1 .4-1 1v9.7c0 .6.4 1 1 1s1-.4 1-1v-9.7c0-.6-.4-1-1-1z' id='Rounded_Rectangle_3'/%3E%3Cpath class='st0' d='M23.7 12.1c-.6 0-1 .4-1 1v5.8c0 .6.4 1 1 1s1-.4 1-1v-5.8c0-.6-.4-1-1-1z' id='Rounded_Rectangle_4'/%3E%3C/svg%3E",
+      "status": 200,
+      "headers": {
+        "content-type": "image/svg+xml;charset=utf-8"
+      },
+      "resourceType": "image",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 4237,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M25.6 13.8l-1.4-.3c-.2-.5-.4-1-.6-1.4l.9-1.3c.4-.5.3-1.3-.1-1.7L23 7.7c-.3-.3-.6-.4-1-.4-.3 0-.6.1-.8.3l-1.2.9c-.5-.3-1-.5-1.5-.6l-.3-1.4c0-.6-.6-1.1-1.3-1.1H15c-.7 0-1.2.5-1.3 1.1L13.5 8c-.5.2-1 .4-1.4.6l-1.3-.9c-.2-.2-.5-.3-.8-.3-.4 0-.7.1-1 .4L7.8 9.1c-.5.5-.5 1.2-.1 1.7l.9 1.3c-.3.5-.5 1-.6 1.4l-1.4.3c-.7 0-1.2.6-1.2 1.3V17c0 .7.5 1.2 1.1 1.3l1.5.2c.2.5.4 1 .6 1.4l-.9 1.3c-.4.5-.3 1.3.1 1.7l1.4 1.4c.3.3.6.4 1 .4.3 0 .6-.1.8-.3l1.3-.9c.5.2 1 .4 1.4.6l.3 1.4c.1.7.7 1.1 1.3 1.1H17c.7 0 1.2-.5 1.3-1.1l.3-1.4c.5-.2 1-.4 1.4-.6l1.3.9c.2.2.5.3.8.3.4 0 .7-.1 1-.4l1.4-1.4c.5-.5.5-1.2.1-1.7L23.5 20c.3-.5.5-1 .6-1.4l1.4-.3c.7-.1 1.1-.7 1.1-1.3v-2c0-.5-.5-1.1-1-1.2zm-1 3.1c0 .1 0 .1 0 0l-1.8.4c-.2 0-.4.2-.4.4-.2.6-.4 1.2-.7 1.6-.1.2-.1.4 0 .6l1 1.4v.1l-1.2 1.2h-.2l-1.4-1c-.2-.1-.4-.1-.6 0-.5.3-1.1.6-1.6.7-.2.1-.4.2-.4.4l-.3 1.8c0 .1-.1.1-.1.1h-1.7c-.1 0-.1 0-.1-.1l-.3-1.7c0-.2-.2-.4-.4-.4-.6-.2-1.2-.4-1.6-.7-.1 0-.2-.1-.3-.1-.1 0-.2 0-.3.1l-1.4 1h-.2l-1.2-1.2v-.1l1-1.4c.1-.2.1-.4 0-.6-.4-.4-.7-1-.8-1.6-.1-.2-.2-.4-.4-.4L7.5 17c-.1 0-.1-.1-.1-.1v-1.7c0-.1 0-.1.1-.1l1.7-.2c.2 0 .4-.2.5-.4.2-.6.4-1.2.7-1.6.1-.2.1-.4 0-.6l-1-1.4v-.1l1.2-1.2h.2l1.4 1c.2.1.4.1.6 0 .5-.3 1.1-.6 1.6-.7.2-.1.4-.2.4-.4l.2-2c0-.1.1-.1.1-.1h1.7c.1 0 .1 0 .1.1l.2 1.7c0 .2.2.4.4.5.6.2 1.2.4 1.7.7.2.1.4.1.6 0l1.4-1h.2l1.2 1.2v.1l-1 1.4c-.1.2-.1.4 0 .6.3.5.6 1.1.7 1.6.1.2.2.4.4.4l1.6.3c.1 0 .1.1.1.1v1.8h.2zM16 11.5c-2.5 0-4.5 2-4.5 4.5s2 4.5 4.5 4.5 4.5-2 4.5-4.5-2-4.5-4.5-4.5zm0 7.3c-1.5 0-2.8-1.3-2.8-2.8s1.3-2.8 2.8-2.8 2.8 1.3 2.8 2.8-1.3 2.8-2.8 2.8z' fill='%23fff'/%3E%3C/svg%3E",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "referer": ""
+      },
+      "resourceType": "image"
+    },
+    {
+      "event": "response",
+      "timestamp": 4237,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M25.6 13.8l-1.4-.3c-.2-.5-.4-1-.6-1.4l.9-1.3c.4-.5.3-1.3-.1-1.7L23 7.7c-.3-.3-.6-.4-1-.4-.3 0-.6.1-.8.3l-1.2.9c-.5-.3-1-.5-1.5-.6l-.3-1.4c0-.6-.6-1.1-1.3-1.1H15c-.7 0-1.2.5-1.3 1.1L13.5 8c-.5.2-1 .4-1.4.6l-1.3-.9c-.2-.2-.5-.3-.8-.3-.4 0-.7.1-1 .4L7.8 9.1c-.5.5-.5 1.2-.1 1.7l.9 1.3c-.3.5-.5 1-.6 1.4l-1.4.3c-.7 0-1.2.6-1.2 1.3V17c0 .7.5 1.2 1.1 1.3l1.5.2c.2.5.4 1 .6 1.4l-.9 1.3c-.4.5-.3 1.3.1 1.7l1.4 1.4c.3.3.6.4 1 .4.3 0 .6-.1.8-.3l1.3-.9c.5.2 1 .4 1.4.6l.3 1.4c.1.7.7 1.1 1.3 1.1H17c.7 0 1.2-.5 1.3-1.1l.3-1.4c.5-.2 1-.4 1.4-.6l1.3.9c.2.2.5.3.8.3.4 0 .7-.1 1-.4l1.4-1.4c.5-.5.5-1.2.1-1.7L23.5 20c.3-.5.5-1 .6-1.4l1.4-.3c.7-.1 1.1-.7 1.1-1.3v-2c0-.5-.5-1.1-1-1.2zm-1 3.1c0 .1 0 .1 0 0l-1.8.4c-.2 0-.4.2-.4.4-.2.6-.4 1.2-.7 1.6-.1.2-.1.4 0 .6l1 1.4v.1l-1.2 1.2h-.2l-1.4-1c-.2-.1-.4-.1-.6 0-.5.3-1.1.6-1.6.7-.2.1-.4.2-.4.4l-.3 1.8c0 .1-.1.1-.1.1h-1.7c-.1 0-.1 0-.1-.1l-.3-1.7c0-.2-.2-.4-.4-.4-.6-.2-1.2-.4-1.6-.7-.1 0-.2-.1-.3-.1-.1 0-.2 0-.3.1l-1.4 1h-.2l-1.2-1.2v-.1l1-1.4c.1-.2.1-.4 0-.6-.4-.4-.7-1-.8-1.6-.1-.2-.2-.4-.4-.4L7.5 17c-.1 0-.1-.1-.1-.1v-1.7c0-.1 0-.1.1-.1l1.7-.2c.2 0 .4-.2.5-.4.2-.6.4-1.2.7-1.6.1-.2.1-.4 0-.6l-1-1.4v-.1l1.2-1.2h.2l1.4 1c.2.1.4.1.6 0 .5-.3 1.1-.6 1.6-.7.2-.1.4-.2.4-.4l.2-2c0-.1.1-.1.1-.1h1.7c.1 0 .1 0 .1.1l.2 1.7c0 .2.2.4.4.5.6.2 1.2.4 1.7.7.2.1.4.1.6 0l1.4-1h.2l1.2 1.2v.1l-1 1.4c-.1.2-.1.4 0 .6.3.5.6 1.1.7 1.6.1.2.2.4.4.4l1.6.3c.1 0 .1.1.1.1v1.8h.2zM16 11.5c-2.5 0-4.5 2-4.5 4.5s2 4.5 4.5 4.5 4.5-2 4.5-4.5-2-4.5-4.5-4.5zm0 7.3c-1.5 0-2.8-1.3-2.8-2.8s1.3-2.8 2.8-2.8 2.8 1.3 2.8 2.8-1.3 2.8-2.8 2.8z' fill='%23fff'/%3E%3C/svg%3E",
+      "status": 200,
+      "headers": {
+        "content-type": "image/svg+xml;charset=utf-8"
+      },
+      "resourceType": "image",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 4237,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3E.st0{fill:%23fff}%3C/style%3E%3Cpath class='st0' d='M4.7 7.7h4.7V5.4H4.7c-1.3 0-2.4 1.1-2.4 2.4v4.7h2.4V7.7z' id='Rectangle_6'/%3E%3Cpath class='st0' d='M4.7 19.5H2.4v4.7c0 1.3 1.1 2.4 2.4 2.4h4.7v-2.4H4.7v-4.7z' id='Rectangle_6_copy'/%3E%3Cpath class='st0' d='M27.3 5.4h-4.7v2.4h4.7v4.7h2.4V7.7c-.1-1.3-1.1-2.3-2.4-2.3z' id='Rectangle_6_copy_2'/%3E%3Cpath class='st0' d='M27.3 24.3h-4.7v2.4h4.7c1.3 0 2.4-1.1 2.4-2.4v-4.7h-2.4v4.7z' id='Rectangle_6_copy_3'/%3E%3C/svg%3E",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "referer": ""
+      },
+      "resourceType": "image"
+    },
+    {
+      "event": "response",
+      "timestamp": 4237,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3E.st0{fill:%23fff}%3C/style%3E%3Cpath class='st0' d='M4.7 7.7h4.7V5.4H4.7c-1.3 0-2.4 1.1-2.4 2.4v4.7h2.4V7.7z' id='Rectangle_6'/%3E%3Cpath class='st0' d='M4.7 19.5H2.4v4.7c0 1.3 1.1 2.4 2.4 2.4h4.7v-2.4H4.7v-4.7z' id='Rectangle_6_copy'/%3E%3Cpath class='st0' d='M27.3 5.4h-4.7v2.4h4.7v4.7h2.4V7.7c-.1-1.3-1.1-2.3-2.4-2.3z' id='Rectangle_6_copy_2'/%3E%3Cpath class='st0' d='M27.3 24.3h-4.7v2.4h4.7c1.3 0 2.4-1.1 2.4-2.4v-4.7h-2.4v4.7z' id='Rectangle_6_copy_3'/%3E%3C/svg%3E",
+      "status": 200,
+      "headers": {
+        "content-type": "image/svg+xml;charset=utf-8"
+      },
+      "resourceType": "image",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 4238,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Cstyle%3E.st1{fill:%231fabe2}%3C/style%3E%3Cpath d='M40 73.5c-18.5 0-33.5-15-33.5-33.5S21.5 6.5 40 6.5s33.5 15 33.5 33.5-15 33.5-33.5 33.5z' opacity='.3' fill='%231fabe2'/%3E%3Cpath class='st1' d='M40 5C20.7 5 5 20.7 5 40s15.7 35 35 35 35-15.7 35-35S59.3 5 40 5zm0 67C22.3 72 8 57.7 8 40S22.3 8 40 8s32 14.3 32 32-14.3 32-32 32z' id='Ellipse_3_copy_2'/%3E%3Cpath class='st1' d='M54 40.3V40h-.1c-.2-.6-.8-1-1.4-1s-1.2.4-1.4 1H51c0 6.1-4.9 11-11 11s-11-4.9-11-11 4.9-11 11-11c.7 0 1.4.1 2 .2v3.3c0 .2.1.3.3.4.1 0 .2.1.3.1s.2 0 .3-.1l7.8-4.5c.2-.1.2-.2.2-.4s-.1-.3-.2-.4l-7.8-4.5c-.2-.1-.4-.1-.6 0-.2.1-.3.2-.3.4v2.7c-.7-.1-1.3-.2-2-.2-7.7 0-14 6.3-14 14s6.3 14 14 14c7.4 0 13.5-5.8 14-13.2v-.5z' id='Ellipse_3'/%3E%3C/svg%3E",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "referer": ""
+      },
+      "resourceType": "image"
+    },
+    {
+      "event": "response",
+      "timestamp": 4238,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Cstyle%3E.st1{fill:%231fabe2}%3C/style%3E%3Cpath d='M40 73.5c-18.5 0-33.5-15-33.5-33.5S21.5 6.5 40 6.5s33.5 15 33.5 33.5-15 33.5-33.5 33.5z' opacity='.3' fill='%231fabe2'/%3E%3Cpath class='st1' d='M40 5C20.7 5 5 20.7 5 40s15.7 35 35 35 35-15.7 35-35S59.3 5 40 5zm0 67C22.3 72 8 57.7 8 40S22.3 8 40 8s32 14.3 32 32-14.3 32-32 32z' id='Ellipse_3_copy_2'/%3E%3Cpath class='st1' d='M54 40.3V40h-.1c-.2-.6-.8-1-1.4-1s-1.2.4-1.4 1H51c0 6.1-4.9 11-11 11s-11-4.9-11-11 4.9-11 11-11c.7 0 1.4.1 2 .2v3.3c0 .2.1.3.3.4.1 0 .2.1.3.1s.2 0 .3-.1l7.8-4.5c.2-.1.2-.2.2-.4s-.1-.3-.2-.4l-7.8-4.5c-.2-.1-.4-.1-.6 0-.2.1-.3.2-.3.4v2.7c-.7-.1-1.3-.2-2-.2-7.7 0-14 6.3-14 14s6.3 14 14 14c7.4 0 13.5-5.8 14-13.2v-.5z' id='Ellipse_3'/%3E%3C/svg%3E",
+      "status": 200,
+      "headers": {
+        "content-type": "image/svg+xml;charset=utf-8"
+      },
+      "resourceType": "image",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 4238,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 68'%3E%3Cpath d='M63.3 32.5L24.3 5v13.4l20.4 14.5c.8.6.8 1.8 0 2.4L24.3 49.6V63l39-27.5c.9-.8.9-2.2 0-3zm-25.3 0L12.8 14.7V25l11.1 7.9c.8.6.8 1.8 0 2.4L12.8 43v10.3L38 35.5c1-.8 1-2.2 0-3zm-20.8.1L4 23.2v6.5l4.5 3.2c.8.6.8 1.8 0 2.4L4 38.4v6.5l13.2-9.4c1-.8 1-2.2 0-2.9z' fill-rule='evenodd' clip-rule='evenodd' fill='%231fabe2'/%3E%3C/svg%3E",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "referer": ""
+      },
+      "resourceType": "image"
+    },
+    {
+      "event": "response",
+      "timestamp": 4238,
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 68'%3E%3Cpath d='M63.3 32.5L24.3 5v13.4l20.4 14.5c.8.6.8 1.8 0 2.4L24.3 49.6V63l39-27.5c.9-.8.9-2.2 0-3zm-25.3 0L12.8 14.7V25l11.1 7.9c.8.6.8 1.8 0 2.4L12.8 43v10.3L38 35.5c1-.8 1-2.2 0-3zm-20.8.1L4 23.2v6.5l4.5 3.2c.8.6.8 1.8 0 2.4L4 38.4v6.5l13.2-9.4c1-.8 1-2.2 0-2.9z' fill-rule='evenodd' clip-rule='evenodd' fill='%231fabe2'/%3E%3C/svg%3E",
+      "status": 200,
+      "headers": {
+        "content-type": "image/svg+xml;charset=utf-8"
+      },
+      "resourceType": "image",
+      "body": "[Body not captured]"
+    },
+    {
+      "event": "request",
+      "timestamp": 4244,
+      "url": "https://licensing.bitmovin.com/licensing",
+      "method": "POST",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "content-type": "text/plain;charset=UTF-8",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36"
+      },
+      "postData": "{\"domain\":\"development.3ss.tv\",\"key\":\"8d2ad7dc-e733-47af-8def-a4b8cc8b2c8b\",\"version\":\"8.162.0\"}",
+      "resourceType": "fetch"
+    },
+    {
+      "event": "response",
+      "timestamp": 4244,
+      "url": "https://api-pet.claro.3ss.tv/api/entitlement/playback",
+      "status": 200,
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "access-control-allow-origin": "https://development.3ss.tv",
+        "access-control-expose-headers": "Set-Cookie",
+        "cache-control": "no-store",
+        "connection": "keep-alive",
+        "content-length": "1310",
+        "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+        "content-type": "application/json; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Tue, 23 Dec 2025 16:16:55 GMT",
+        "etag": "W/\"51e-4NJnpdjPs/kCLAj4EHs7fQfwqCA\"",
+        "origin-agent-cluster": "?1",
+        "referrer-policy": "no-referrer",
+        "set-cookie": "sessionId=64a546e3-a627-55c2-b5eb-959a0686be2e; Domain=3ss.tv; Path=/; Secure; SameSite=None\nup=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyLCJ1c2VybmFtZSI6Im5vY2JyYXNpbCIsInVzZXJQQ0xldmVsRXBnIjoiOTkiLCJ1c2VyUGNFeHRlbmRlZFJhdGluZ3MiOiIiLCJzdHJlYW1pbmdTZXNzaW9uSWQiOiJiODkxY2YxMy1iOTA1LTQyZDYtODQwNy0wMzY5MGE4YTc4NTkiLCJpYXQiOjE3NjY1MDY2MTV9.VtAH44US-Za5zASE4-ahNaHJn3BIqo4B6R1oV2egUis; Max-Age=15552000; Domain=3ss.tv; Path=/; Expires=Sun, 21 Jun 2026 16:16:55 GMT; Secure; SameSite=None",
+        "strict-transport-security": "max-age=15552000; includeSubDomains",
+        "vary": "Origin",
+        "x-content-type-options": "nosniff",
+        "x-dns-prefetch-control": "off",
+        "x-download-options": "noopen",
+        "x-frame-options": "SAMEORIGIN",
+        "x-permitted-cross-domain-policies": "none",
+        "x-xss-protection": "0"
+      },
+      "resourceType": "xhr",
+      "body": "{\"success\":true,\"data\":{\"token\":\"EYrr8RllmCFauX26DkoQ3ZCFWPw/zfa5Ng+42tNyYrvxHb3VOyCbpmeTBOiS1SqRLefuRZnIPInEEtTsiE2yufow/4a0niiDv/3zuzuyH8F+4mjjej38e2Q4EgOiqYp/LPdh+qSAGCptwUaXDBhzKSgx3h/wx30h2XMHVP+ZYCXN7DEQRG/9iEB9FwKin8kU5rI4u6D9KFrnQ10t+G/AMPD/KdsQ/ENjoJN4AMdxPSyrreWzJkGSRRTtRqnGl7uOGbytC1VB30e062r/fhZ6BmxxZHGMPPT1iKOWP6aRMFOcOuZ0keB0E/Uo0mGv6NIx\",\"manifest\":\"https://getcdn.nowonline.com.br/Content/Channel/SPOGLHD/dsc4/manifest.mpd\",\"private_data\":\"cookie=eyJhbGciOiJIUzI1NiJ9.eyJwYXlsb2FkIjoicHcyYkZiVWozSlA1TTFWRDdlRzZ3WDVmY05xcmVUQ0ZSOE8zd0xaRjRLSFAyNnJpNDBKZW40MC9yY0gzWm5ka2ZyNyt5VG1IMktYbjkxaWVxSHRTUkN3cHdTTFBCK2FVNGs4aVhYY2NsY3p4WFFFVzhJcjRUUTNpVVVmQ212Sjc4NUw5MmEreTBrK0hiUlVNNnhXSElOdVdSSTdzUVFTQXlxYUR0eTNaT2Y3NzRaZDlIeW5XWUg2NFdaNjRqR21oRGgvZUxjOVloalg2NGZieVBPWHhzeW5kamxpVjJxWGtQWm9MSExjTEJyQmF1QkdxeEwybEhEcGZvM05Wb2NyV1dJU0dwbnJrdFl5RjdEUWZ4VFJLMUp0SStpMzNUZDdYUVlMS1hRVT0iLCJpc3MiOiJBVlMiLCJleHAiOjE3ODIwNTg2MTMsIm5vbmNlIjoiW0JANWRmMjM1MWIifQ.XzMa7wnRs7M8mS32hmbOAI3z7UwbmzengiwTAvoDIVU|avs_id=124|videoType=LIVE|platform=SMARTTVSAMSUNG|accountDeviceId=9de6d87a-5207-4228-8746-9de3f794a082\",\"license_url\":\"https://proxy.claro01.verspective.net/multirights/widevine\",\"drm_provider\":\"claro\"},\"err\":null,\"transaction_id\":\"3a704439-f3a5-4762-85fb-c3e5b67ff63a\",\"servertime\":1766506615972}"
+    },
+    {
+      "event": "request",
+      "timestamp": 4245,
+      "url": "https://analytics-ingress-global.bitmovin.com/analytics",
+      "method": "POST",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "content-type": "text/plain",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        ":authority": "analytics-ingress-global.bitmovin.com",
+        ":method": "POST",
+        ":path": "/analytics",
+        ":scheme": "https",
+        "accept": "*/*",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "content-length": "1315",
+        "origin": "https://development.3ss.tv",
+        "priority": "u=1, i",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site"
+      },
+      "postData": "{\"platform\":\"web\",\"playerStartupTime\":1,\"pageLoadType\":1,\"path\":\"/claro-smarttv/feature/CS-1408-only-bitmovin-player\",\"language\":\"en-US\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36\",\"screenWidth\":800,\"screenHeight\":600,\"isLive\":false,\"videoDuration\":0,\"size\":\"WINDOW\",\"time\":1766506616024,\"videoWindowWidth\":1264,\"videoWindowHeight\":711,\"droppedFrames\":0,\"played\":0,\"buffered\":0,\"paused\":0,\"ad\":0,\"seeked\":0,\"videoPlaybackWidth\":0,\"videoPlaybackHeight\":0,\"videoBitrate\":0,\"audioBitrate\":0,\"videoTimeStart\":0,\"videoTimeEnd\":0,\"videoStartupTime\":0,\"duration\":1,\"startupTime\":0,\"analyticsVersion\":\"v2.32.5\",\"pageLoadTime\":4233,\"completedTotal\":0,\"player\":\"bitmovin\",\"version\":\"bitmovin-8.162.0\",\"playerTech\":\"unknown\",\"key\":\"03B9B05A-B60E-4E9C-AC02-1E171B603575\",\"playerKey\":\"8d2ad7dc-e733-47af-8def-a4b8cc8b2c8b\",\"domain\":\"localhost\",\"impressionId\":\"236dc63d-cf0e-4dd7-abc7-386d2cdc78f6\",\"userId\":\"2723e07d-758b-43ce-8cad-90e294217529\",\"state\":\"setup\",\"streamFormat\":\"unknown\",\"isMuted\":false,\"isCasting\":false,\"subtitleEnabled\":false,\"downloadSpeedInfo\":{\"segmentsDownloadCount\":0,\"segmentsDownloadSize\":0,\"segmentsDownloadTime\":0,\"avgDownloadSpeed\":0,\"minDownloadSpeed\":0,\"maxDownloadSpeed\":0,\"avgTimeToFirstByte\":0},\"sequenceNumber\":0}",
+      "resourceType": "xhr"
+    },
+    {
+      "event": "response",
+      "timestamp": 4246,
+      "url": "https://analytics-ingress-global.bitmovin.com/licensing",
+      "status": 200,
+      "headers": {
+        "access-control-allow-headers": "Origin, Accept, Content-Type, X-Requested-With, Content-Length, Accept-Encoding, X-CSRF-Token, Authorization, X-Bitmovin-Routingkey",
+        "access-control-allow-methods": "HEAD,GET,POST,PUT,DELETE,OPTIONS",
+        "access-control-allow-origin": "*",
+        "alt-svc": "clear",
+        "content-length": "117",
+        "content-type": "application/json",
+        "date": "Tue, 23 Dec 2025 16:16:56 GMT",
+        "via": "1.1 google"
+      },
+      "resourceType": "xhr",
+      "body": "{\"status\":\"granted\",\"message\":\"There you go.\",\"features\":{\"errorDetails\":{\"enabled\":true,\"numberOfHttpRequests\":10}}}"
+    },
+    {
+      "event": "request",
+      "timestamp": 4253,
+      "url": "https://getcdn.nowonline.com.br/Content/Channel/SPOGLHD/dsc2/manifest.mpd",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://development.3ss.tv/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.0.0 Safari/537.36",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "resourceType": "fetch"
+    },
+    {
+      "event": "response",
+      "timestamp": 4275,
+      "url": "https://analytics-ingress-global.bitmovin.com/analytics",
+      "status": 204,
+      "headers": {
+        "access-control-allow-headers": "Origin, Accept, Content-Type, X-Requested-With, Content-Length, Accept-Encoding, X-CSRF-Token, Authorization, X-Bitmovin-Routingkey",
+        "access-control-allow-methods": "HEAD,GET,POST,PUT,DELETE,OPTIONS",
+        "access-control-allow-origin": "*",
+        "alt-svc": "clear",
+        "content-type": "application/json",
+        "date": "Tue, 23 Dec 2025 16:16:56 GMT",
+        "via": "1.1 google"
+      },
+      "resourceType": "xhr",
+      "body": ""
+    },
+    {
+      "event": "response",
+      "timestamp": 4356,
+      "url": "https://licensing.bitmovin.com/licensing",
+      "status": 200,
+      "headers": {
+        "access-control-allow-headers": "Origin, Accept, Content-Type, X-Requested-With, Content-Length, Accept-Encoding, X-CSRF-Token, Authorization",
+        "access-control-allow-methods": "HEAD,GET,POST,PUT,DELETE,OPTIONS",
+        "access-control-allow-origin": "*",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+        "content-length": "46",
+        "content-type": "application/json",
+        "date": "Tue, 23 Dec 2025 16:16:56 GMT",
+        "via": "1.1 google"
+      },
+      "resourceType": "fetch",
+      "body": "{\"status\":\"granted\",\"message\":\"There you go.\"}"
+    },
+    {
+      "event": "requestfailed",
+      "timestamp": 24255,
+      "url": "https://getcdn.nowonline.com.br/Content/Channel/SPOGLHD/dsc2/manifest.mpd",
+      "errorText": "net::ERR_ABORTED"
+    }
+  ]
+}
