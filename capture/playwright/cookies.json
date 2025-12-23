@@ -1,0 +1,112 @@
+[
+  {
+    "name": "PF",
+    "value": "IDRnGsHwBizpysFUsktBXsIMZMvjgd8OgTNIfi4qcx32",
+    "domain": ".3ss.tv",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "avs_cookie",
+    "value": "eyJhbGciOiJIUzI1NiJ9.eyJwYXlsb2FkIjoiN09rT1U0cXY5WEdDZ3RRVlh0d0tNZ280WCtyZmoveEtZR1c2alFvZ214Z3JTbUkzRE1JQ2pOVFAzT3lSK1B1c1VMdDFYbVFPd0dac1ptVFNpQmtoVGVyU2NYdjVVOTVJcWhsVjczTDg4K3BFVzg0bGFrRXc1VmNyYjZrTXR0YlhSQjdXL2Yrb2pYZTJlbVNJUG9wdHVTQ0dtWVF2eHh0QzNreDUzeisxcG9adDlMQzQ1Vk1kakdlSnJUTzd0UG9hR0JjRjBaZHRkTlhmOXRSWXZabHJnZ01Ka1hNQlpQU2dxbGdSUWcrWjNHSHFDMXkrMm9za3FDUllYd0JUZ3pHS0RDTVRoT05rRTh2L2NRT2tFV2c0UE40S2pkdmNsMmNIN3QzOUNiVT0iLCJpc3MiOiJBVlMiLCJleHAiOjE3ODIwNTg1NjgsIm5vbmNlIjoiW0JAMWZlZTdmNzMifQ.Gdpb9PJmnEXIq-MABUcgHbexY-vbTTKoh1oXqr2IKyY",
+    "domain": ".3ss.tv",
+    "path": "/",
+    "expires": 1782058569.526266,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "LoginInfo",
+    "value": "%22%7B%22resultCode%22%3A%22OK%22%2C%22errorDescription%22%3A%22%22%2C%22message%22%3A%22%22%2C%22systemTime%22%3A1766506569%2C%22crmAccountId%22%3A%22nocbrasil%22%2C%22userName%22%3A%22NET%20SAO%20PAULO%20LTDA%22%2C%22idmSessionId%22%3A%22%22%2C%22defaultServiceID%22%3A%22313560111003%22%2C%22serviceIDList%22%3Anull%2C%22isTvVas%22%3Afalse%7D%22",
+    "domain": ".3ss.tv",
+    "path": "/",
+    "expires": 1782058569.526282,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "avs_user_info",
+    "value": "NET%20SAO%20PAULO%20LTDA%7C%7Cgustavo.carminatti%40gmail.com",
+    "domain": ".3ss.tv",
+    "path": "/",
+    "expires": 1782058569.526298,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "avs_authmethod",
+    "value": "PASSWORD",
+    "domain": ".3ss.tv",
+    "path": "/",
+    "expires": 1782058569.526308,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sessionId",
+    "value": "2a0e59b7-1b68-4567-becc-8d2ad4798b10",
+    "domain": ".3ss.tv",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dtCookie",
+    "value": "v_4_srv_6_sn_7F48B7E5A0856AEDADB71A099479601A_perc_100000_ol_0_mul_1_app-3Ab630a8e1ad80f46c_1",
+    "domain": ".3ss.tv",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "6df00a0c49b6e342f9ed3346cca75ca4",
+    "value": "b73fdebea89852df9f086c12c3d44208",
+    "domain": ".3ss.tv",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "cookiesession1",
+    "value": "678A3E2BE5A3F43B761B3AD105D7ECFC",
+    "domain": ".3ss.tv",
+    "path": "/",
+    "expires": 1798042569.526349,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "up",
+    "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIyLCJ1c2VybmFtZSI6Im5vY2JyYXNpbCIsInVzZXJQQ0xldmVsRXBnIjoiOTkiLCJ1c2VyUGNFeHRlbmRlZFJhdGluZ3MiOiIiLCJzdHJlYW1pbmdTZXNzaW9uSWQiOiJiNGU5ODIyOC0zYWRlLTRkY2MtYWFmNS01M2IzMjg0ZDVjYzgiLCJpYXQiOjE3NjY1MDY1NzJ9.LBLQFRw4-BRip2EArg5SWQGjJ7oVVxTlyxGcE0ZqRno",
+    "domain": ".3ss.tv",
+    "path": "/",
+    "expires": 1782058572.658489,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bitmovin_analytics_uuid",
+    "value": "a35d8195-f70a-4014-83f9-9f3471af9e67",
+    "domain": "development.3ss.tv",
+    "path": "/",
+    "expires": 1798042572.666406,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

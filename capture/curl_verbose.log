@@ -1,0 +1,64 @@
+* WARNING: failed to open cookie file "/workspace/capture/cookies.txt"
+* Host development.3ss.tv:443 was resolved.
+* IPv6: (none)
+* IPv4: 85.9.62.216
+*   Trying 85.9.62.216:443...
+* Connected to development.3ss.tv (85.9.62.216) port 443
+* ALPN: curl offers h2,http/1.1
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+*  CAfile: /etc/ssl/certs/ca-certificates.crt
+*  CApath: /etc/ssl/certs
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [104 bytes data]
+* TLSv1.2 (IN), TLS handshake, Certificate (11):
+{ [3664 bytes data]
+* TLSv1.2 (IN), TLS handshake, Server key exchange (12):
+{ [333 bytes data]
+* TLSv1.2 (IN), TLS handshake, Server finished (14):
+{ [4 bytes data]
+* TLSv1.2 (OUT), TLS handshake, Client key exchange (16):
+} [70 bytes data]
+* TLSv1.2 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.2 (OUT), TLS handshake, Finished (20):
+} [16 bytes data]
+* TLSv1.2 (IN), TLS handshake, Finished (20):
+{ [16 bytes data]
+* SSL connection using TLSv1.2 / ECDHE-RSA-AES256-GCM-SHA384 / prime256v1 / rsaEncryption
+* ALPN: server accepted http/1.1
+* Server certificate:
+*  subject: CN=*.3ss.tv
+*  start date: Aug  6 00:00:00 2025 GMT
+*  expire date: Aug 30 23:59:59 2026 GMT
+*  subjectAltName: host "development.3ss.tv" matched cert's "*.3ss.tv"
+*  issuer: C=US; O=DigiCert Inc; OU=www.digicert.com; CN=GeoTrust TLS RSA CA G1
+*  SSL certificate verify ok.
+*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption
+*   Certificate level 1: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption
+*   Certificate level 2: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption
+* using HTTP/1.x
+} [5 bytes data]
+> GET /claro-smarttv/feature/CS-1408-only-bitmovin-player/ HTTP/1.1
+> Host: development.3ss.tv
+> User-Agent: curl/8.5.0
+> Accept: */*
+> Accept-Encoding: deflate, gzip, br, zstd
+> 
+{ [5 bytes data]
+< HTTP/1.1 200 OK
+< Date: Tue, 23 Dec 2025 16:14:56 GMT
+< Server: Apache/2.4.18 (Ubuntu)
+< Last-Modified: Tue, 22 Oct 2024 12:29:52 GMT
+< ETag: "1090-6250fed165fce-gzip"
+< Accept-Ranges: bytes
+< Vary: Accept-Encoding
+< Content-Encoding: gzip
+< Content-Length: 1840
+< Content-Type: text/html
+< 
+{ [5 bytes data]
+* Connection #0 to host development.3ss.tv left intact
+curl: unknown --write-out variable: 'redirect_count'

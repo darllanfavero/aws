@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:15:20 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:28:59 GMT
+ETag: "f1e-6250fe9e8cb14"
+Accept-Ranges: bytes
+Content-Length: 3870
+Content-Type: image/vnd.microsoft.icon
+

@@ -1,0 +1,23 @@
+log: 12-23 16:16:08.444 V/BpkCoreEngine: Loading engine...
+log: 12-23 16:16:08.450 V/BpkCoreEngine: Version: 29e2399
+log: 12-23 16:16:08.450 V/BpkCoreEngine: Registering system functions...
+log: 12-23 16:16:08.450 D/BpkAdMgr: Native PAL manager registered
+log: 12-23 16:16:08.451 V/BpkCoreEngine: Took 7ms to load
+log: [TEST] Device ID: 3faf8a31-1dde-41a7-ba84-f126adb23319
+info: [TEST] Logged in successfully with user "nocbrasil".
+log: [TEST] Device ID: 3faf8a31-1dde-41a7-ba84-f126adb23319
+log: [TEST] Device ID: 3faf8a31-1dde-41a7-ba84-f126adb23319
+info: [TEST] Successfull play on "124".
+log: [TEST] Environment  {NODE_ENV: production, PUBLIC_URL: https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player, WDS_SOCKET_HOST: undefined, WDS_SOCKET_PATH: undefined, WDS_SOCKET_PORT: undefined}
+log: %cAdaptive Video Streaming Service by www.bitmovin.com color:blue;font-weight:bold;font-size:14px;
+log: %cPlayer Version 8.162.0 color:black;font-weight:bold;font-size:12px;
+info: [TEST] Player initialized: {"ui":false,"key":"8d2ad7dc-e733-47af-8def-a4b8cc8b2c8b","analytics":{"key":"03B9B05A-B60E-4E9C-AC02-1E171B603575","config":{"origin":"localhost"},"playerKey":"8d2ad7dc-e733-47af-8def-a4b8cc8b2c8b","isLive":false},"playback":{"autoplay":true,"preferredTech":[{"player":"html5","streaming":"dash"}]},"network":{"requestApi":"fetch"},"adaptation":{"preload":false,"limitToPlayerSize":true,"bitrates":{"maxSelectableVideoBitrate":"3000kbps"},"mobile":{"preload":false,"limitToPlayerSize":true,"bitrates":{"maxSelectableVideoBitrate":"3000kbps"}},"desktop":{"preload":false,"limitToPlayerSize":true,"bitrates":{"maxSelectableVideoBitrate":"3000kbps"}}},"tweaks":{"file_protocol":true,"app_id":"3ss_test_dev","clear_buffers_on_seeking_backwards":true,"startup_threshold":2},"buffer":{"video":{"forwardduration":40},"audio":{"forwardduration":40}},"live":{"lowLatency":{"catchup":{"playbackRateThreshold":2,"playbackRate":1.05},"fallback":{"playbackRateThreshold":2,"playbackRate":0.95}}},"style":{}}
+info: [TEST] Starting stream {"dash":"https://getcdn.nowonline.com.br/Content/Channel/SPOGLHD/dsc2/manifest.mpd","drm":{"widevine":{"LA_URL":"https://proxy.claro01.verspective.net/multirights/widevine","utf8message":true,"plaintextChallenge":true,"headers":{"Content-Type":"text/xml","privateData":"cookie=eyJhbGciOiJIUzI1NiJ9.eyJwYXlsb2FkIjoiN09rT1U0cXY5WEdDZ3RRVlh0d0tNZ280WCtyZmoveEtZR1c2alFvZ214Z3JTbUkzRE1JQ2pOVFAzT3lSK1B1c1VMdDFYbVFPd0dac1ptVFNpQmtoVGVyU2NYdjVVOTVJcWhsVjczTDg4K3BFVzg0bGFrRXc1VmNyYjZrTXR0YlhSQjdXL2Yrb2pYZTJlbVNJUG9wdHVTQ0dtWVF2eHh0QzNreDUzeisxcG9adDlMQzQ1Vk1kakdlSnJUTzd0UG9hR0JjRjBaZHRkTlhmOXRSWXZabHJnZ01Ka1hNQlpQU2dxbGdSUWcrWjNHSHFDMXkrMm9za3FDUllYd0JUZ3pHS0RDTVRoT05rRTh2L2NRT2tFV2c0UE40S2pkdmNsMmNIN3QzOUNiVT0iLCJpc3MiOiJBVlMiLCJleHAiOjE3ODIwNTg1NjgsIm5vbmNlIjoiW0JAMWZlZTdmNzMifQ.Gdpb9PJmnEXIq-MABUcgHbexY-vbTTKoh1oXqr2IKyY|avs_id=124|videoType=LIVE|platform=SMARTTVSAMSUNG|accountDeviceId=3faf8a31-1dde-41a7-ba84-f126adb23319"}}}}
+warning: It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior.
+error: [TEST] Error occurred while initializing the player: TypeError: Cannot set properties of undefined (setting 'body')
+    at R (https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/main.6a287f32.chunk.js:2:10577)
+    at e.<computed>.<computed> [as preprocess] (https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/common_app.1cbf92e3.chunk.js:2:908879)
+    at <computed> [as preprocessResponse] (https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/common_app.1cbf92e3.chunk.js:2:903810)
+    at <computed> (https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/common_app.1cbf92e3.chunk.js:2:904651)
+log: [TEST] 2025-12-23T16:16:38.454Z  jsHeapSizeLimit = 3760MB, totalJSHeapSize = 12.7MB, usedJSHeapSize = 11.9MB
+log: [TEST] 2025-12-23T16:16:38.454Z Target/Current latency: -1/0

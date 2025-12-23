@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:15:19 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:28:59 GMT
+ETag: "1ec-6250fe9e8cefc"
+Accept-Ranges: bytes
+Content-Length: 492
+Content-Type: application/json
+
