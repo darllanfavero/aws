@@ -1,0 +1,385 @@
+═══════════════════════════════════════════════════════════════════════════════
+CAPTURA RAW COMPLETA - TODOS OS HEADERS E RESPOSTAS
+URL: https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/
+Data: 23 de Dezembro de 2025
+═══════════════════════════════════════════════════════════════════════════════
+
+═══════════════════════════════════════════════════════════════════════════════
+REQUISIÇÃO 1: PÁGINA HTML PRINCIPAL
+═══════════════════════════════════════════════════════════════════════════════
+
+→ REQUEST:
+──────────────────────────────────────────────────────────────────────────────
+GET /claro-smarttv/feature/CS-1408-only-bitmovin-player/ HTTP/1.1
+Host: development.3ss.tv
+Accept: */*
+Accept-Encoding: deflate, gzip, br, zstd
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+
+← RESPONSE:
+──────────────────────────────────────────────────────────────────────────────
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:15:27 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:29:52 GMT
+ETag: "1090-6250fed165fce-gzip"
+Accept-Ranges: bytes
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Content-Length: 1840
+Content-Type: text/html
+
+SSL/TLS INFO:
+──────────────────────────────────────────────────────────────────────────────
+Protocol: TLSv1.2
+Cipher: ECDHE-RSA-AES256-GCM-SHA384
+Curve: prime256v1
+Server IP: 85.9.62.216
+Certificate Subject: CN=*.3ss.tv
+Certificate Issuer: C=US; O=DigiCert Inc; OU=www.digicert.com; CN=GeoTrust TLS RSA CA G1
+Certificate Valid: Aug 6 00:00:00 2025 GMT to Aug 30 23:59:59 2026 GMT
+ALPN: http/1.1
+
+COOKIES:
+──────────────────────────────────────────────────────────────────────────────
+Nenhum cookie enviado.
+Nenhum cookie recebido.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+REQUISIÇÃO 2: FAVICON.ICO
+═══════════════════════════════════════════════════════════════════════════════
+
+→ REQUEST:
+──────────────────────────────────────────────────────────────────────────────
+GET /claro-smarttv/feature/CS-1408-only-bitmovin-player/favicon.ico HTTP/1.1
+Host: development.3ss.tv
+Accept: */*
+Accept-Encoding: deflate, gzip, br, zstd
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Referer: https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/
+
+← RESPONSE:
+──────────────────────────────────────────────────────────────────────────────
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:16:05 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:28:59 GMT
+ETag: "f46-6250fe9e8cb14"
+Accept-Ranges: bytes
+Content-Length: 3910
+Content-Type: image/x-icon
+
+COOKIES:
+──────────────────────────────────────────────────────────────────────────────
+Nenhum cookie enviado.
+Nenhum cookie recebido.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+REQUISIÇÃO 3: CSS - COMMON_APP.6BBE9984.CHUNK.CSS
+═══════════════════════════════════════════════════════════════════════════════
+
+→ REQUEST:
+──────────────────────────────────────────────────────────────────────────────
+GET /claro-smarttv/feature/CS-1408-only-bitmovin-player/static/css/common_app.6bbe9984.chunk.css HTTP/1.1
+Host: development.3ss.tv
+Accept: */*
+Accept-Encoding: deflate, gzip, br, zstd
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Referer: https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/
+
+← RESPONSE:
+──────────────────────────────────────────────────────────────────────────────
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:16:06 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:29:52 GMT
+ETag: "1fb88-6250fed165fce-gzip"
+Accept-Ranges: bytes
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Content-Length: 130952
+Content-Type: text/css
+
+COOKIES:
+──────────────────────────────────────────────────────────────────────────────
+Nenhum cookie enviado.
+Nenhum cookie recebido.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+REQUISIÇÃO 4: SPINNER.PNG
+═══════════════════════════════════════════════════════════════════════════════
+
+→ REQUEST:
+──────────────────────────────────────────────────────────────────────────────
+GET /claro-smarttv/feature/CS-1408-only-bitmovin-player/spinner.png HTTP/1.1
+Host: development.3ss.tv
+Accept: */*
+Accept-Encoding: deflate, gzip, br, zstd
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Referer: https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/
+
+← RESPONSE:
+──────────────────────────────────────────────────────────────────────────────
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:16:06 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:28:59 GMT
+ETag: "9d2-6250fe9e8cb14"
+Accept-Ranges: bytes
+Content-Length: 2514
+Content-Type: image/png
+
+COOKIES:
+──────────────────────────────────────────────────────────────────────────────
+Nenhum cookie enviado.
+Nenhum cookie recebido.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+REQUISIÇÃO 5: VENDOR_REACT.D487D4E0.CHUNK.JS
+═══════════════════════════════════════════════════════════════════════════════
+
+→ REQUEST:
+──────────────────────────────────────────────────────────────────────────────
+GET /claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/vendor_react.d487d4e0.chunk.js HTTP/1.1
+Host: development.3ss.tv
+Accept: */*
+Accept-Encoding: deflate, gzip, br, zstd
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Referer: https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/
+
+← RESPONSE:
+──────────────────────────────────────────────────────────────────────────────
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:16:07 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:29:52 GMT
+ETag: "22eb9-6250fed165fce-gzip"
+Accept-Ranges: bytes
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Content-Length: 143033
+Content-Type: application/javascript
+
+COOKIES:
+──────────────────────────────────────────────────────────────────────────────
+Nenhum cookie enviado.
+Nenhum cookie recebido.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+REQUISIÇÃO 6: COMMON_APP.1CBF92E3.CHUNK.JS
+═══════════════════════════════════════════════════════════════════════════════
+
+→ REQUEST:
+──────────────────────────────────────────────────────────────────────────────
+GET /claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/common_app.1cbf92e3.chunk.js HTTP/1.1
+Host: development.3ss.tv
+Accept: */*
+Accept-Encoding: deflate, gzip, br, zstd
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Referer: https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/
+
+← RESPONSE:
+──────────────────────────────────────────────────────────────────────────────
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:16:07 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:29:52 GMT
+ETag: "3063dc-6250fed165fce-gzip"
+Accept-Ranges: bytes
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Content-Length: 3171292
+Content-Type: application/javascript
+
+COOKIES:
+──────────────────────────────────────────────────────────────────────────────
+Nenhum cookie enviado.
+Nenhum cookie recebido.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+REQUISIÇÃO 7: MAIN.6A287F32.CHUNK.JS
+═══════════════════════════════════════════════════════════════════════════════
+
+→ REQUEST:
+──────────────────────────────────────────────────────────────────────────────
+GET /claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/main.6a287f32.chunk.js HTTP/1.1
+Host: development.3ss.tv
+Accept: */*
+Accept-Encoding: deflate, gzip, br, zstd
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Referer: https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/
+
+← RESPONSE:
+──────────────────────────────────────────────────────────────────────────────
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:16:08 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:29:52 GMT
+ETag: "6dcb-6250fed16197e-gzip"
+Accept-Ranges: bytes
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Content-Length: 28107
+Content-Type: application/javascript
+
+COOKIES:
+──────────────────────────────────────────────────────────────────────────────
+Nenhum cookie enviado.
+Nenhum cookie recebido.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+REQUISIÇÃO 8: 4.6565E1E1.CHUNK.JS (CARREGAMENTO DINÂMICO)
+═══════════════════════════════════════════════════════════════════════════════
+
+→ REQUEST:
+──────────────────────────────────────────────────────────────────────────────
+GET /claro-smarttv/feature/CS-1408-only-bitmovin-player/static/js/4.6565e1e1.chunk.js HTTP/1.1
+Host: development.3ss.tv
+Accept: */*
+Accept-Encoding: deflate, gzip, br, zstd
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Referer: https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/
+
+← RESPONSE:
+──────────────────────────────────────────────────────────────────────────────
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:16:08 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:29:52 GMT
+ETag: "106b-6250fed165fce-gzip"
+Accept-Ranges: bytes
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Content-Length: 4203
+Content-Type: application/javascript
+
+COOKIES:
+──────────────────────────────────────────────────────────────────────────────
+Nenhum cookie enviado.
+Nenhum cookie recebido.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+REQUISIÇÃO 9: MANIFEST.JSON
+═══════════════════════════════════════════════════════════════════════════════
+
+→ REQUEST:
+──────────────────────────────────────────────────────────────────────────────
+GET /claro-smarttv/feature/CS-1408-only-bitmovin-player/manifest.json HTTP/1.1
+Host: development.3ss.tv
+Accept: */*
+Accept-Encoding: deflate, gzip, br, zstd
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Referer: https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/
+
+← RESPONSE:
+──────────────────────────────────────────────────────────────────────────────
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:16:17 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:28:59 GMT
+ETag: "1ec-6250fe9e8cefc"
+Accept-Ranges: bytes
+Content-Length: 492
+Content-Type: application/json
+
+COOKIES:
+──────────────────────────────────────────────────────────────────────────────
+Nenhum cookie enviado.
+Nenhum cookie recebido.
+
+BODY:
+──────────────────────────────────────────────────────────────────────────────
+{
+  "short_name": "React App",
+  "name": "Create React App Sample",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
+
+
+═══════════════════════════════════════════════════════════════════════════════
+REQUISIÇÃO 10: LOGO192.PNG
+═══════════════════════════════════════════════════════════════════════════════
+
+→ REQUEST:
+──────────────────────────────────────────────────────────────────────────────
+GET /claro-smarttv/feature/CS-1408-only-bitmovin-player/logo192.png HTTP/1.1
+Host: development.3ss.tv
+Accept: */*
+Accept-Encoding: deflate, gzip, br, zstd
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Referer: https://development.3ss.tv/claro-smarttv/feature/CS-1408-only-bitmovin-player/
+
+← RESPONSE:
+──────────────────────────────────────────────────────────────────────────────
+HTTP/1.1 200 OK
+Date: Tue, 23 Dec 2025 16:16:18 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Last-Modified: Tue, 22 Oct 2024 12:28:59 GMT
+ETag: "14e3-6250fe9e8cb14"
+Accept-Ranges: bytes
+Content-Length: 5347
+Content-Type: image/png
+
+COOKIES:
+──────────────────────────────────────────────────────────────────────────────
+Nenhum cookie enviado.
+Nenhum cookie recebido.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+RESUMO FINAL
+═══════════════════════════════════════════════════════════════════════════════
+
+Total de Requisições: 10
+Total de Dados Transferidos: 3.488.538 bytes (3.33 MB)
+Cookies Totais: 0 (nenhum)
+Protocolo: HTTPS (TLSv1.2)
+Servidor: Apache/2.4.18 (Ubuntu)
+IP do Servidor: 85.9.62.216
+Compressão: gzip habilitada para HTML, CSS e JS
+
+ORDEM DE CARREGAMENTO:
+1. index.html (1.840 bytes gzip)
+2. favicon.ico (3.910 bytes)
+3. common_app.css (130.952 bytes gzip)
+4. spinner.png (2.514 bytes)
+5. vendor_react.js (143.033 bytes gzip)
+6. common_app.js (3.171.292 bytes gzip)
+7. main.js (28.107 bytes gzip)
+8. 4.chunk.js (4.203 bytes gzip) - Carregado dinamicamente
+9. manifest.json (492 bytes)
+10. logo192.png (5.347 bytes)
+
+TODOS OS STATUS CODES: 200 OK
+TODOS OS MÉTODOS: GET
+NENHUM ERRO DETECTADO
+
+═══════════════════════════════════════════════════════════════════════════════
