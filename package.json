@@ -1,0 +1,14 @@
+{
+  "name": "traffic-capture",
+  "version": "1.0.0",
+  "description": "Script para capturar todo o tráfego HTTP/HTTPS de uma página web",
+  "main": "capture-traffic.js",
+  "scripts": {
+    "capture": "node capture-traffic.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.5.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
